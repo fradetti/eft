@@ -10,6 +10,16 @@
     "destination": "DXB"
   },
   {
+    "date": "2026-12-16",
+    "flight": "EK705",
+    "scheduled_departure": "2026-12-16 02:40+04:00",
+    "actual_departure": "2026-12-16 03:12+04:00",
+    "delay_minutes": 32,
+    "status": "Departed",
+    "origin": "DXB",
+    "destination": "SEZ"
+  },
+  {
     "date": "2026-12-14",
     "flight": "EK78",
     "scheduled_departure": "2026-12-14 14:30+01:00",
